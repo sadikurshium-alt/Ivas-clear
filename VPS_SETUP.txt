@@ -1,0 +1,17 @@
+SMS ZONE - READY-TO-RUN VPS BUNDLE
+=====================================
+Your Main Bot API, 8 Forwarder Bots, Admin ID, Gate Passcode (d.bin) and Database (testy.db) are ALREADY included.
+No extra API setup is needed on your VPS.
+
+IMPORTANT: Before starting on your VPS, stop the bot in this web studio so Telegram does not get duplicate polling.
+
+--- Linux / Ubuntu / Debian VPS ---
+1. Upload & unzip this folder on your VPS:
+   unzip sms-zone-bot-vps-ready.zip && cd sms-zone-vps-ready
+2a. Run 24/7 with auto-restart (Recommended):
+   bash install_service.sh
+2b. Or run directly in background:
+   bash start.sh
+
+--- Windows VPS ---
+Double-click start_windows.bat (requires Python 3.10+).
