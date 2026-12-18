@@ -1,0 +1,3 @@
+# SMS HUB uses Python 3.10+ standard library only.
+# Optional: improves +1 / +7 multi-country carrier ISO detection
+phonenumbers>=8.13.0
